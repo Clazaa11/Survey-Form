@@ -1,0 +1,63 @@
+body{
+    background-color: #f0f8ff;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#title {
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 50px;
+    color: #1e90ff;
+    margin-bottom: 5px;
+}
+
+#description {
+  text-align: center;
+  font-size: 15px;
+  margin-bottom: 20px;
+  margin-top: 0;
+}
+
+form {
+  background-color: #ffffff;
+  max-width: 600px;
+  margin: auto;
+  padding: 25px 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.1);
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+#name, #email, #number, #dropdown, textarea{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 4px;
+    border: 1px solid #add8e6;
+    box-sizing: border-box;
+}
+
+#submit {
+    display: inline-block;
+    background-color: #1e90ff;
+    padding: 12px 24px;
+    margin-top: 25px;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+#submit:hover {
+    background-color: #0056b3;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+}
